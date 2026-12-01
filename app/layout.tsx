@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import './globals.css'
 import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from '../lib/site'
 
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <div className="mk">{children}</div>
+        <SpeedInsights />
       </body>
     </html>
   )
