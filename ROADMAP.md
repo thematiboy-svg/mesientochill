@@ -31,5 +31,7 @@ Lista técnica mínima; el orden y el contexto están en el documento.
 
 - Aviso legal y privacidad con los datos de la titular (Mónica Muñoz Garduño, NIF, domicilio en Zamora) y contacto por formulario.
 - Sistema de diseño (`/design-system`): Fundamentos (color primitivo y semántico, contraste, tipografía, espaciado, rejilla, radios, sombras, movimiento, iconos y accesibilidad), iconos de disciplina descargables en `/iconos/`, estados de hover y foco, y cabecera fija.
+- Sistema de diseño: Normas de uso (qué sí y qué no por color, tipografía, logotipo, componentes, textos e imágenes; `app/design-system/normas.ts`) y Voz y contenido (rasgos de la voz, tono según el momento, vocabulario, gramática y formato, textos de interfaz, antes y después y lista de comprobación; `app/design-system/voz.ts`).
+- FAQ de lesiones: Mónica también pregunta por ellas en la primera entrevista.
 - Foco visible en campos, chips y casillas; hover del chip seleccionado corregido.
 - Figma: variables, estilos y librería de componentes con auto layout (página «Componentes»), y el dosier comercial.
